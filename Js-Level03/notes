@@ -1,0 +1,147 @@
+// Higher Order Function
+// function abcd() {
+//   return function () {
+//     console.log("Hello");
+//   };
+// }
+
+// const a = abcd();
+
+// a();
+
+// --------------------------------------------
+
+// Constructor Function
+
+// function a(name) {
+//   this.name = name;
+// }
+
+// const b = new a("Hello");
+// const c = new a("H");
+// const d = new a("Hello");
+// const e = new a("Hello");
+
+// console.log(b);
+// console.log(c);
+// console.log(d);
+// console.log(e);   when same props req to create various elems then we use CFunct()
+
+// --------------------------------------------
+
+// var ans = (function () {
+//     var privateVal = 12;
+//     return {
+//       getter: function () {
+//         console.log(privateVal);
+//       },
+//       setter: function (val) {
+//         privateVal = val;
+//       },
+//     };
+//   })();
+
+//   ans.setter(19);
+
+//   ans.getter();
+
+// --------------------------------------------
+
+// const student = {
+//   isStudent: "yes",
+//   canFly: "no",
+//   canWalk: "yes",
+//   canTalk: "yes",
+// };
+
+// const aStudent = {
+//   canCreateGreatStuff: "yes",
+//   canStudyWell: "yes",
+// };
+
+// aStudent.__proto__ = student;
+
+// --------------------------------------------
+
+// const a = {
+//   name: "Hello",
+//   display: function () {
+//     console.log(this); //object in method (this form)
+//   },
+// };
+
+// a.display();
+
+// --------------------------------------------
+// var button = document.querySelector("button");
+
+// button.addEventListener("click", function () {
+//   this.style.color = "red";
+//   this.innerHTML = "Hello";
+// });
+
+// --------------------------------------------
+
+// Call Apply Bind
+
+// function abcd() {
+//   console.log(this.age);
+// }
+
+// var obj = {
+//   age: 24,
+// };
+
+// abcd.call(obj);
+
+// --------------------------------------------
+
+// function abcd(val1, val2, val3) {
+//     console.log(this.age, val1, val2, val3);
+//   }
+
+//   const obj = {
+//     age: 10,
+//   };
+
+//   abcd.call(obj, 1, 2, 3);
+
+// --------------------------------------------
+
+// function abcd(val1, val2, val3) {
+//   console.log(this.age, val1, val2, val3);
+// }
+
+// const obj = {
+//   age: 10,
+// };
+
+// abcd.apply(obj, [1, 2, 3]);
+
+// --------------------------------------------
+// function abcd() {
+//     console.log(this);
+//   }
+
+//   var obj = {
+//     age: 24,
+//   };
+
+//   var bindFunc = abcd.bind(obj);
+
+//   bindFunc();
+
+// --------------------------------------------
+// Pure and Impure Functions
+
+// function abcd(val) {
+//   return Math.random() * val;
+// }
+
+// let a = abcd(2);
+// let b = abcd(2);
+
+// console.log(a);
+// console.log(b);
+
+// --------------------------------------------
